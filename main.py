@@ -1,7 +1,7 @@
 import json,os
 from urllib.request import Request,urlopen
 U=os.environ['MAKEFUN_ENV_URL']
-N,K,M=8000,275,10**5
+N,K,M=12000,275,10**5
 S=[-1]*128
 J=[-1]*128
 def I(r,f):return r*4+(f-r%2)//2 if(0<=r<8)*(0<=f<8)else-1
